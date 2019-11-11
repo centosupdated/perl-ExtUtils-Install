@@ -1,6 +1,6 @@
 Name:           perl-ExtUtils-Install
 Version:        2.04
-Release:        367%{?dist}
+Release:        368%{?dist}
 Summary:        Install Perl files from here to there
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -75,6 +75,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 2.04-368
+- Rebuild with enable hardening (bug #1636329)
+
 * Sat Feb 11 2017 Fedora Release Engineering <releng@fedoraproject.org> - 2.04-367
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_26_Mass_Rebuild
 
